@@ -17,15 +17,9 @@
   "apkPesan": "",
   "apkUrl": "",
   "patchJs": "",
-  "ver": 2,
+  "ver": 3,
   "files": {
-    "rumah_hantu.html": 2,
-    "rk_fitur.js": 1,
-    "hantu_data.js": 1,
-    "grandpa_data.js": 1,
-    "npc_data.js": 1,
-    "kabin_data.js": 1,
-    "rs_data.js": 1
+    "rumah_hantu.html": 3
   },
   "media": {}
 }
