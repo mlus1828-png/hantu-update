@@ -1,0 +1,31 @@
+{
+  "aktif": true,
+  "ghostSpeed": 1,
+  "ghostCount": 0,
+  "tawaKali": 1,
+  "playerWalk": 1,
+  "playerRun": 1,
+  "batuMax": 4,
+  "batuIsiDetik": 5,
+  "petaSkala": 1.33,
+  "hantuTatap": 1,
+  "tatapJarak": 9,
+  "tatapDetik": 0.6,
+  "apkMin": 0,
+  "pengumuman": "",
+  "pesanTutup": "",
+  "apkPesan": "",
+  "apkUrl": "",
+  "patchJs": "",
+  "ver": 1,
+  "files": {
+    "rumah_hantu.html": 1,
+    "rk_fitur.js": 1,
+    "hantu_data.js": 1,
+    "grandpa_data.js": 1,
+    "npc_data.js": 1,
+    "kabin_data.js": 1,
+    "rs_data.js": 1
+  },
+  "media": {}
+}
