@@ -5,8 +5,8 @@
   "tawaKali": 1,
   "playerWalk": 1,
   "playerRun": 1,
-  "batuMax": 4,
-  "batuIsiDetik": 5,
+  "batuMax": 5,
+  "batuIsiDetik": 6,
   "petaSkala": 1.33,
   "hantuTatap": 1,
   "tatapJarak": 9,
@@ -17,9 +17,9 @@
   "apkPesan": "",
   "apkUrl": "",
   "patchJs": "",
-  "ver": 7,
+  "ver": 8,
   "files": {
-    "rumah_hantu.html": 7,
+    "rumah_hantu.html": 8,
     "rk_fitur.js": 7
   },
   "media": {}
