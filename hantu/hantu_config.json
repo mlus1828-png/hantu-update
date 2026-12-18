@@ -1,5 +1,5 @@
 {
-  "aktif": true,
+  "aktif": false,
   "ghostSpeed": 1,
   "ghostCount": 0,
   "tawaKali": 1,
@@ -17,9 +17,9 @@
   "apkPesan": "",
   "apkUrl": "",
   "patchJs": "",
-  "ver": 3,
+  "ver": 4,
   "files": {
-    "rumah_hantu.html": 3
+    "rumah_hantu.html": 4
   },
   "media": {}
 }
